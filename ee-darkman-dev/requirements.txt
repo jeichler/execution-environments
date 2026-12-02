@@ -1,2 +1,2 @@
-hcloud==2.27.0
+hcloud==2.28.0
 ansible-merge-vars==5.0.0
