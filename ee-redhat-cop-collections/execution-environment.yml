@@ -2,7 +2,7 @@
 version: 3
 images:
   base_image:
-    name: quay.io/centos/centos:stream9-minimal@sha256:da4e309bf97dc65fda579d4a9fc469de488f31c1b5473d7361e7a3b5351fe25c
+    name: quay.io/centos/centos:stream9-minimal@sha256:b1399ca8f346b0aadf6ae95c3859c9d41a3c2c7bd7787735f409eb8ce721de0a
 dependencies:
   ansible_core:
     package_pip: ansible-core==2.22.1
